@@ -18,6 +18,22 @@ This lab deploys a public website using the static website feature of Azure Blob
 - Publishing and validating web content
 - Cleaning up resources to control cost
 
+## Business Problem and Solution
+
+**Problem:** An organization needs to publish web content, such as a product page, event site or documentation portal, quickly, affordably and reliably without running its own servers.
+
+**Solution:** Azure Blob Storage static website hosting serves the content from a managed platform.
+
+| Business need | How this solution helps |
+|---|---|
+| Control cost | No virtual machine runs around the clock; charges are mainly for storage, operations and outbound data. |
+| Launch quickly | Enabling one setting and uploading a file puts a page online. |
+| Reduce maintenance | Azure patches and runs the underlying platform. |
+| Handle growth | Traffic increases can be absorbed without adding servers. |
+| Reduce attack surface | There is no server operating system to secure, though account access and content still need protection. |
+
+**Limitations:** This approach serves static content only (HTML, CSS, JavaScript and images). Features such as logins or payments need other services, for example Azure Functions and a database. A production site would likely also need a custom domain, caching, monitoring and possibly geo-redundant storage, because LRS keeps copies in a single datacenter.
+
 ## Architecture
 
 ```mermaid
