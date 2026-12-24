@@ -6,6 +6,9 @@
 
 **Author:** Howells Ekwueme
 
+## 🎥 Watch Me Complete This Lab Here!
+<https://loom.com/share/ab204a2a12d34d48ab03b5030730259d>
+
 ## Overview
 
 This lab deploys a public website using the static website feature of Azure Blob Storage. There are no servers to build or patch: Azure runs the infrastructure, and I supply the content.
@@ -157,10 +160,9 @@ Open the Primary endpoint URL in a new browser tab.
 | "404 - The requested content does not exist" | Confirm the file is named exactly `index.html` (case-sensitive) and is in the `$web` container. |
 | "Storage account name is already taken" | Add numbers to the name, for example `stlab01yourname99`. |
 
-## Cleanup
+## 🌐 Live Website
+👉 (Check out My Website!)
+https://stlab01howells.z13.web.core.windows.net/
 
-Deleting the resource group permanently removes everything inside it.
 
-1. Go to **Resource groups** and open `rg-lab01-yourname`.
-2. Select **Delete resource group**.
-3. Type the name to confirm, then select **Delete**.
+
