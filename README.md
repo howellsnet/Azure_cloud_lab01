@@ -160,9 +160,7 @@ Open the Primary endpoint URL in a new browser tab.
 | "404 - The requested content does not exist" | Confirm the file is named exactly `index.html` (case-sensitive) and is in the `$web` container. |
 | "Storage account name is already taken" | Add numbers to the name, for example `stlab01yourname99`. |
 
-## 🌐 Live Website
-👉 (Check out My Website!)
-https://stlab01howells.z13.web.core.windows.net/
+
 
 
 
